@@ -46,7 +46,7 @@ const Card = () => {
                             className="group relative flex flex-col bg-zinc-900/80 border border-white/10 hover:border-amber-300/40 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-black/60 transition-all duration-300"
                             key={item.id}>
                             <a href={item.url} target='_blank' rel='noreferrer' className="flex flex-col h-full">
-                                <div className="relative overflow-hidden bg-zinc-950 aspect-[4/3]">
+                                <div className="relative overflow-hidden bg-zinc-950 aspect-4/3">
                                     <img
                                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                                         src={item.download_url}
